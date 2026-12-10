@@ -36,6 +36,7 @@ Suggests:
     igraph,
     jsonlite,
     leaflet,
+    mgcv,
     networkD3,
     pROC,
     reticulate,
