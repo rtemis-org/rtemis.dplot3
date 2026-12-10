@@ -201,7 +201,7 @@ export_plotly <- function(
     )
   } else {
     if (verbosity > 0L) {
-      msgdone()
+      msgend()
     }
   }
 } # /rtemis.dplot3::export_plotly

@@ -22,7 +22,11 @@
 #' fonts and grid of a plot.
 #'
 #' @keywords internal
-#' @import S7 data.table graphics rtemis.core stats
+#' @import data.table graphics rtemis.core stats
+#' @rawNamespace import(S7, except = ":=")
+# data.table's `:=` is the operator used inside `[.data.table`; S7's `:=`,
+# exported by S7 releases after 0.2.2, is excluded so the two imports do not
+# collide.
 #' @rawNamespace import(grDevices, except = gray)
 #' @importFrom rtemis train se cluster mgetnames
 #' @importFrom utils head tail

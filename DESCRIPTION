@@ -1,12 +1,12 @@
 Package: rtemis.dplot3
 Title: Interactive 'plotly' Graphics for the 'rtemis' Ecosystem
-Version: 0.1.0
-Date: 2026-10-13
+Version: 0.1.1
+Date: 2026-12-10
 Authors@R: person(given = "E.D.", family = "Gennatas", role = c("aut", "cre", "cph"), 
     email = "gennatas@gmail.com", comment = c(ORCID = "0000-0001-9280-3609"))
-Description: Interactive 'plotly', 'networkD3', 'threejs' and 'leaflet' graphics: scatter, 3D
+Description: Interactive 'plotly', 'networkD3', 'threejs', and 'leaflet' graphics: scatter, 3D
     scatter, bar, box, density, heatmap, pie, calibration, confusion matrix, ROC, survival,
-    time series, spectrogram, volcano, protein annotation, network, map and table plots, with
+    time series, spectrogram, volcano, protein annotation, network, map, and table plots, with
     'rtemis' themes and palettes. These functions began as part of the 'rtemis' package
     (<doi:10.32614/CRAN.package.rtemis>); 'rtemis.draw' provides their successors.
 License: BSD_3_clause + file LICENSE
@@ -20,7 +20,7 @@ Imports:
     graphics,
     plotly,
     rtemis (>= 1.4.2),
-    rtemis.core (>= 0.4.6),
+    rtemis.core (>= 0.5.0),
     rtemis.draw (>= 0.5.3),
     S7,
     stats,
@@ -50,4 +50,4 @@ Language: en-US
 LazyData: true
 Roxygen: list(markdown = TRUE)
 Config/testthat/edition: 3
-Config/roxygen2/version: 8.1.1
+Config/roxygen2/version: 8.1.2
